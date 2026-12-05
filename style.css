@@ -1,15 +1,14 @@
 /* ==========================================================
    Nevystantys augalai: botanikos studijos stilius
-   Paletę lengva keisti čia, viename bloke
    ========================================================== */
 :root {
-    --bg: #FAF8F5;            /* šilta kreminė */
-    --bg-alt: #F3EFE8;        /* šiek tiek tamsesnė smėlio */
-    --text: #1F2922;          /* šilta antracito žalia */
+    --bg: #FAF8F5;
+    --bg-alt: #F3EFE8;
+    --text: #1F2922;
     --text-muted: #5A645C;
-    --moss: #2C4234;          /* samanų žalia */
+    --moss: #2C4234;
     --moss-hover: #3D5A47;
-    --earth: #7A6548;         /* žemės ruda (smulkiems akcentams) */
+    --earth: #7A6548;
     --border: #E6E1D8;
     --white: #FFFFFF;
 
@@ -28,7 +27,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 90px; /* kad lipnus header neuždengtų skyrių antraščių */
+    scroll-padding-top: 90px;
 }
 
 body {
@@ -65,7 +64,6 @@ a {
     padding: 0 24px;
 }
 
-/* Siauresnis tekstinis stulpelis geresniam skaitymui */
 .narrow {
     max-width: 720px;
 }
@@ -131,7 +129,6 @@ a {
     transform: translateY(-1px);
 }
 
-/* Mobiliojo meniu mygtukas (kompiuteryje paslėptas) */
 .menu-toggle {
     display: none;
     background: none;
@@ -259,7 +256,7 @@ h2 {
     line-height: 1.7;
 }
 
-/* Kaina: aiškiai išskirta, bet rami */
+/* Kaina */
 .card-content .price {
     margin-top: 18px;
     padding-top: 16px;
@@ -278,12 +275,10 @@ h2 {
     color: var(--earth);
 }
 
-/* Atstumas, kai užrašas yra PRIEŠ kainą (pvz., "nuo") */
 .card-content .price .price-prefix {
     margin-right: 4px;
 }
 
-/* Atstumas, kai užrašas yra UŽ kainos (pvz., "+ PVM") */
 .card-content .price .price-vat {
     margin-left: 6px;
 }
@@ -407,7 +402,6 @@ h2 {
         display: block;
     }
 
-    /* Meniu atsidaro kaip panelė po antraštės (JS prideda klasę .active) */
     .nav-links {
         display: none;
         position: absolute;
@@ -455,13 +449,11 @@ h2 {
     }
 }
 
-/* Pelės užvedimo efektai nereikalingi liečiamuose ekranuose */
 @media (hover: none) {
     .card:hover { transform: none; }
     .card:hover img { transform: none; }
 }
 
-/* Pagarba žmonėms, kurie išjungia animacijas */
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after {

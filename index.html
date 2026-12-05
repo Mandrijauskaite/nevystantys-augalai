@@ -1,270 +1,231 @@
 <!DOCTYPE html>
 <html lang="lt">
 <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WM8LSXDT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- PAGRINDINIAI SEO ELEMENTAI -->
     <title>Nevystantys augalai | Stabilizuotos samanos ir gėlės interjerui</title>
-    <meta name="description" content="Rankų darbo stabilizuoti augalai, miegantys augalai ir samanų paveikslai. Ilgaamžis grožis be priežiūros jūsų namams ar biurui.">
-    <meta name="robots" content="index, follow">
-
-    <!-- OPEN GRAPH (Gražiam vaizdui dalinantis Facebook / Messenger) -->
-    <meta property="og:title" content="Nevystantys augalai | Stabilizuotos samanos ir gėlės">
-    <meta property="og:description" content="Ilgaamžiai stabilizuoti augalai, kurių nereikia laistyti. Išsirinkite kompoziciją namams ar dovanai.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="1.webp">
-
-    <!-- STRUKTŪRIZUOTI DUOMENYS (Schema.org) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Florist",
-      "name": "Nevystantys augalai",
-      "description": "Stabilizuoti augalai, miegantys augalai ir samanų dekoracijos interjerui.",
-      "sameAs": [
-        "https://facebook.com"
-      ]
-    }
-    </script>
-
-    <!-- GOOGLE FONTS: Cormorant Garamond (antraštės) + Plus Jakarta Sans (tekstas) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- NAVIGACIJA -->
     <header class="site-header">
         <div class="container nav-container">
             <a href="#" class="logo">Nevystantys augalai</a>
-            <button id="mobile-menu-btn" class="menu-toggle" aria-label="Atidaryti meniu">&#9776;</button>
-            <nav aria-label="Pagrindinė navigacija">
-                <ul class="nav-links">
-                    <li><a href="#apie">Apie augalus</a></li>
-                    <li><a href="#katalogas">Kompozicijos</a></li>
-                    <li><a href="#prieziura">Priežiūra</a></li>
-                    <li><a href="#kontaktai" class="btn-nav">Užsakyti</a></li>
-                </ul>
-            </nav>
+            <button class="menu-toggle" aria-label="Meniu">☰</button>
+            <ul class="nav-links">
+                <li><a href="#apie">Apie augalus</a></li>
+                <li><a href="#kompozicijos">Kompozicijos</a></li>
+                <li><a href="#prieziura">Priežiūra</a></li>
+                <li><a href="#uzsakyti" class="btn-nav">Užsakyti</a></li>
+            </ul>
         </div>
     </header>
 
-    <main>
-        <!-- PAGRINDINIS EKRANAS (HERO) -->
-        <section class="hero">
-            <div class="container">
-                <h1>Stabilizuoti augalai ir samanų kompozicijos jūsų namams</h1>
-                <p>Natūralus grožis, kuris išlieka šviežias iki 5–10 metų. Nereikia nei laistyti, nei saulės šviesos.</p>
-                <a href="#katalogas" class="btn-primary">Peržiūrėti darbus</a>
+    <section class="hero">
+        <div class="container">
+            <h1>Stabilizuoti augalai ir samanų kompozicijos jūsų namams</h1>
+            <p>Natūralus grožis, kuris išlieka šviežias iki 5–10 metų. Nereikia nei laistyti, nei saulės šviesos.</p>
+            <a href="#kompozicijos" class="btn-primary">Peržiūrėti darbus</a>
+        </div>
+    </section>
+
+    <section id="apie" class="section">
+        <div class="container narrow">
+            <h2>Kas yra stabilizuoti (miegantys) augalai?</h2>
+            <p>Tai 100 % natūralūs augalai, kurių natūralios sultys specialaus proceso metu pakeičiamos ekologišku glicerino tirpalu. Dėl to augalai išlaiko savo natūralią formą, spalvą ir minkštumą daugelį metų.</p>
+        </div>
+    </section>
+
+    <section id="kompozicijos" class="section bg-light">
+        <div class="container">
+            <h2>Populiariausios kompozicijos</h2>
+            <div class="grid">
+
+                <!-- NAUJAUSIOS KOMPOZICIJOS -->
+                <article class="card">
+                    <div class="card-media">
+                        <img src="7.webp" alt="Kalėdinė stabilizuotų augalų kompozicija ant juodo žiedo stovo">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kompozicija ant juodo žiedo</h3>
+                        <p>Moderni šventinė kompozicija su stabilizuota žaluma ir kalėdiniais žaisliukais ant metalinio stovo.</p>
+                        <div class="price">15 €<span class="price-vat">+ PVM</span></div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="8.webp" alt="Prabangi violetinio eukalipto ir uogų kompozicija apvalioje auksinėje vazoje">
+                    </div>
+                    <div class="card-content">
+                        <h3>Eukaliptai apvalioje auksinėje vazoje</h3>
+                        <p>Prabangi ir sodri stabilizuoto violetinio eukalipto bei uogų kompozicija išskirtinėje auksinėje vazoje.</p>
+                        <div class="price">85 €<span class="price-vat">+ PVM</span></div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="9.webp" alt="Stabilizuotų augalų kompozicija aukštoje auksinėje vazoje">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kompozicija aukštoje auksinėje vazoje</h3>
+                        <p>Elegantiškas stabilizuotos žalumos, uogų ir violetinių lapų derinys briaunuotoje auksinėje vazoje.</p>
+                        <div class="price">35 €<span class="price-vat">+ PVM</span></div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="10.webp" alt="Šventinė žvakidės kompozicija su aukšta juoda žvake">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kompozicija su juoda žvake</h3>
+                        <p>Stilingas stalo akcentas su stabilizuotais spygliuočiais, eukaliptu, raudonu kaspinu ir juoda žvake.</p>
+                        <div class="price">20 €<span class="price-vat">+ PVM</span></div>
+                    </div>
+                </article>
+
+                <!-- ANKSTESNĖS KOMPOZICIJOS -->
+                <article class="card">
+                    <div class="card-media">
+                        <img src="1.webp" alt="Stabilizuotos alyvuogių šakelės šviesioje tekstūrinėje vazoje">
+                    </div>
+                    <div class="card-content">
+                        <h3>Alyvuogių šakelės vazoje</h3>
+                        <p>Subtilus akcentas svetainei ar darbo stalui.</p>
+                        <div class="price"><span class="price-prefix">Kaina nuo</span>25 €</div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="2.webp" alt="Minimalistinė gerberos ir smilgų kompozicija juodoje vazoje">
+                    </div>
+                    <div class="card-content">
+                        <h3>Minimalistinė gėlių kompozicija</h3>
+                        <p>Modernus derinys juodoje briaunuotoje vazoje.</p>
+                        <div class="price"><span class="price-prefix">Kaina nuo</span>30 €</div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="3.webp" alt="Spalvingas stabilizuotų gėlių vainikėlis ant betoninio stovelio">
+                    </div>
+                    <div class="card-content">
+                        <h3>Stabilizuotų gėlių vainikėlis</h3>
+                        <p>Rankų darbo spalvingas vainikėlis ant stovelio.</p>
+                        <div class="price"><span class="price-prefix">Kaina nuo</span>40 €</div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="4.webp" alt="Tamsiai violetinis stabilizuotas eukaliptas stiklinėje vazoje">
+                    </div>
+                    <div class="card-content">
+                        <h3>Violetinis eukaliptas vazoje</h3>
+                        <p>Prabangus tamsių atspalvių eukaliptas stiklinėje vazoje.</p>
+                        <div class="price"><span class="price-prefix">Kaina nuo</span>28 €</div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="5.webp" alt="Žalias stabilizuotas palmės lapas smėlio spalvos vazoje">
+                    </div>
+                    <div class="card-content">
+                        <h3>Stabilizuotas palmės lapas</h3>
+                        <p>Egzotiškas akcentas smėlio spalvos keraminėje vazoje.</p>
+                        <div class="price"><span class="price-prefix">Kaina nuo</span>22 €</div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="6.webp" alt="Nevystantis kiaulpienės pūkas dekoratyvinėje akmeninėje vazoje">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kiaulpienės pūkas akmeninėje vazoje</h3>
+                        <p>Išskirtinė ir lengva gamtos detalė jūsų interjerui.</p>
+                        <div class="price"><span class="price-prefix">Kaina nuo</span>35 €</div>
+                    </div>
+                </article>
+
             </div>
-        </section>
-
-        <!-- APIE STABILIZUOTUS AUGALUS -->
-        <section id="apie" class="section">
-            <div class="container narrow">
-                <h2>Kas yra stabilizuoti (miegantys) augalai?</h2>
-                <p>Tai 100 % natūralūs augalai, kurių natūralios sultys specialaus proceso metu pakeičiamos ekologišku glicerino tirpalu. Dėl to augalai išlaiko savo natūralią formą, spalvą ir minkštumą daugelį metų.</p>
-            </div>
-        </section>
-
-        <!-- PREKIŲ / DARBŲ KATALOGAS -->
-        <section id="katalogas" class="section bg-light">
-            <div class="container">
-                <h2>Populiariausios kompozicijos</h2>
-                <div class="grid">
-
-    <!-- NAUJAUSIOS KOMPOZICIJOS (visada dėkite čia, į patį viršų) -->
-    <article class="card">
-        <div class="card-media">
-            <img src="7.webp" alt="Kalėdinė stabilizuotų augalų kompozicija ant juodo žiedo stovo">
         </div>
-        <div class="card-content">
-            <h3>Kompozicija ant juodo žiedo</h3>
-            <p>Moderni šventinė kompozicija su stabilizuota žaluma ir kalėdiniais žaisliukais ant metalinio stovo.</p>
-            <div class="price">15 € <span>+ PVM</span></div>
+    </section>
+
+    <section id="prieziura" class="section">
+        <div class="container narrow">
+            <h2>Kaip prižiūrėti stabilizuotus augalus?</h2>
+            <ul class="care-list">
+                <li><strong>Nelaistykite:</strong> Vanduo gali pažeisti augalo struktūrą.</li>
+                <li><strong>Venkite tiesioginės saulės:</strong> Tiesioginiai spinduliai gali išblukinti spalvas.</li>
+                <li><strong>Laikykite kambario temperatūroje:</strong> Idealu, kai patalpos drėgmė neviršija 70 %.</li>
+            </ul>
         </div>
-    </article>
+    </section>
 
-    <article class="card">
-        <div class="card-media">
-            <img src="8.webp" alt="Prabangi violetinio eukalipto ir uogų kompozicija apvalioje auksinėje vazoje">
+    <section id="uzsakyti" class="section bg-light">
+        <div class="container form-container">
+            <h2>Norite užsakyti ar pasitarti?</h2>
+            <p>Parašykite mums arba susisiekite per Facebook puslapį.</p>
+            <form class="contact-form" name="uzsakymas" method="POST" data-netlify="true">
+                <label for="name">Jūsų vardas</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="contact">El. paštas arba telefonas</label>
+                <input type="text" id="contact" name="contact" required>
+
+                <label for="message">Kokia kompozicija domina?</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit" class="btn-primary">Siųsti užklausą</button>
+            </form>
         </div>
-        <div class="card-content">
-            <h3>Eukaliptai apvalioje auksinėje vazoje</h3>
-            <p>Prabangi ir sodri stabilizuoto violetinio eukalipto bei uogų kompozicija išskirtinėje auksinėje vazoje.</p>
-            <div class="price">85 € <span>+ PVM</span></div>
-        </div>
-    </article>
+    </section>
 
-    <article class="card">
-        <div class="card-media">
-            <img src="9.webp" alt="Stabilizuotų augalų kompozicija aukštoje auksinėje vazoje">
-        </div>
-        <div class="card-content">
-            <h3>Kompozicija aukštoje auksinėje vazoje</h3>
-            <p>Elegantiškas stabilizuotos žalumos, uogų ir violetinių lapų derinys briaunuotoje auksinėje vazoje.</p>
-            <div class="price">35 € <span>+ PVM</span></div>
-        </div>
-    </article>
-
-    <article class="card">
-        <div class="card-media">
-            <img src="10.webp" alt="Šventinė žvakidės kompozicija su aukšta juoda žvake">
-        </div>
-        <div class="card-content">
-            <h3>Kompozicija su juoda žvake</h3>
-            <p>Stilingas stalo akcentas su stabilizuotais spygliuočiais, eukaliptu, raudonu kaspinu ir juoda žvake.</p>
-            <div class="price">20 € <span>+ PVM</span></div>
-        </div>
-    </article>
-
-    <!-- SENESNĖS KOMPOZICIJOS (jos automatiškai pasislinks žemyn) -->
-    <article class="card">
-        <div class="card-media">
-            <img src="1.webp" alt="Stabilizuotos alyvuogių šakelės šviesioje tekstūrinėje vazoje">
-        </div>
-        <div class="card-content">
-            <h3>Alyvuogių šakelės vazoje</h3>
-            ...
-        </div>
-    </article>
-
-    <!-- čia lieka kitos senos kortelės (2.webp, 3.webp ir t.t.) -->
-
-</div>
-
-
-                    <article class="card">
-                        <div class="card-media">
-                            <img src="1.webp" alt="Stabilizuotos alyvuogių šakelės šviesioje tekstūrinėje vazoje" width="400" height="300" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <h3>Alyvuogių šakelės vazoje</h3>
-                            <p>Subtilus akcentas svetainei ar darbo stalui.</p>
-                            <p class="price"><span>Kaina nuo</span> 25 €</p>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <div class="card-media">
-                            <img src="2.webp" alt="Minimalistinė gerberos ir smilgų kompozicija juodoje vazoje" width="400" height="300" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <h3>Minimalistinė gėlių kompozicija</h3>
-                            <p>Modernus derinys juodoje briaunuotoje vazoje.</p>
-                            <p class="price"><span>Kaina nuo</span> 30 €</p>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <div class="card-media">
-                            <img src="3.webp" alt="Spalvingas stabilizuotų gėlių vainikėlis ant betoninio stovelio" width="400" height="300" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <h3>Stabilizuotų gėlių vainikėlis</h3>
-                            <p>Rankų darbo spalvingas vainikėlis ant stovelio.</p>
-                            <p class="price"><span>Kaina nuo</span> 40 €</p>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <div class="card-media">
-                            <img src="4.webp" alt="Tamsiai violetinis stabilizuotas eukaliptas stiklinėje vazoje" width="400" height="300" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <h3>Violetinis eukaliptas vazoje</h3>
-                            <p>Prabangus tamsių atspalvių eukaliptas stiklinėje vazoje.</p>
-                            <p class="price"><span>Kaina nuo</span> 28 €</p>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <div class="card-media">
-                            <img src="5.webp" alt="Žalias stabilizuotas palmės lapas smėlio spalvos vazoje" width="400" height="300" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <h3>Stabilizuotas palmės lapas</h3>
-                            <p>Egzotiškas akcentas smėlio spalvos keraminėje vazoje.</p>
-                            <p class="price"><span>Kaina nuo</span> 22 €</p>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <div class="card-media">
-                            <img src="6.webp" alt="Nevystantis kiaulpienės pūkas dekoratyvinėje akmeninėje vazoje" width="400" height="300" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <h3>Kiaulpienės pūkas akmeninėje vazoje</h3>
-                            <p>Išskirtinė ir lengva gamtos detalė jūsų interjerui.</p>
-                            <p class="price"><span>Kaina nuo</span> 35 €</p>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- PRIEŽIŪROS ATMINTINĖ -->
-        <section id="prieziura" class="section">
-            <div class="container narrow">
-                <h2>Kaip prižiūrėti stabilizuotus augalus?</h2>
-                <ul class="care-list">
-                    <li><strong>Nelaistykite:</strong> Vanduo gali pažeisti augalo struktūrą.</li>
-                    <li><strong>Venkite tiesioginės saulės:</strong> Tiesioginiai spinduliai gali išblukinti spalvas.</li>
-                    <li><strong>Laikykite kambario temperatūroje:</strong> Idealu, kai patalpos drėgmė neviršija 70 %.</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- KONTAKTŲ FORMA -->
-        <section id="kontaktai" class="section bg-light">
-            <div class="container form-container">
-                <h2>Norite užsakyti ar pasitarti?</h2>
-                <p>Parašykite mums arba susisiekite per <a href="https://www.facebook.com/nevystantysaugalai/?locale=lt_LT" target="_blank" rel="noopener">Facebook puslapį</a>.</p>
-
-                <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-
-                    <input type="hidden" name="access_key" value="7fb3aaad-ea7f-4382-9e48-34f726a61f77">
-
-                    <label for="name">Jūsų vardas</label>
-                    <input type="text" id="name" name="name" required placeholder="Pvz., Agnė">
-
-                    <label for="email">El. paštas arba telefonas</label>
-                    <input type="text" id="email" name="email" required placeholder="agne@pastas.lt">
-
-                    <label for="message">Kokia kompozicija domina?</label>
-                    <textarea id="message" name="message" rows="4" required placeholder="Norėčiau užsakyti samanų paveikslą..."></textarea>
-
-                    <button type="submit" class="btn-primary">Siųsti užklausą</button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <!-- PORAŠTĖS (FOOTER) -->
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 Nevystantys augalai. Visos teisės saugomos.</p>
+            <p>© 2026 Nevystantys augalai. Visos teisės saugomos.</p>
         </div>
     </footer>
 
-    <!-- NUOTRAUKŲ PADIDINIMO LANGAS (LIGHTBOX) -->
-    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
-        <button id="lightbox-close" class="lightbox-close" aria-label="Uždaryti">&times;</button>
-        <img id="lightbox-img" src="" alt="">
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Uždaryti">×</button>
+        <img src="" alt="Padidinta nuotrauka">
     </div>
 
-    <script src="script.js"></script>
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
 
-</body>
-</html>
+menuToggle.addEventListener('click', () => {
+navLinks.classList.toggle('active');
+});
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = lightbox.querySelector('img');
+const lightboxClose = lightbox.querySelector('.lightbox-close');
+document.querySelectorAll('.card img').forEach(img => {
+img.style.cursor = 'zoom-in';
+img.addEventListener('click', () => {
+lightboxImg.src = img.src;
+lightbox.classList.add('active');
+});
+});
+lightboxClose.addEventListener('click', () => {
+lightbox.classList.remove('active');
+});
+lightbox.addEventListener('click', (e) => {
+if (e.target === lightbox) lightbox.classList.remove('active');
+});
+<FollowUp>
+Jei norite, galime:
+* Prijungti **tikrą Facebook nuorodą** prie užsakymo skilties.
+* Pakeisti arba patikslinti kurios nors naujos kompozicijos **pavadinimą ar aprašymą**.
+</FollowUp>

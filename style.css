@@ -276,7 +276,16 @@ h2 {
     font-size: 0.85rem;
     font-weight: 500;
     color: var(--earth);
+}
+
+/* Atstumas, kai užrašas yra PRIEŠ kainą (pvz., "nuo") */
+.card-content .price .price-prefix {
     margin-right: 4px;
+}
+
+/* Atstumas, kai užrašas yra UŽ kainos (pvz., "+ PVM") */
+.card-content .price .price-vat {
+    margin-left: 6px;
 }
 
 /* ---------- Priežiūros sąrašas ---------- */

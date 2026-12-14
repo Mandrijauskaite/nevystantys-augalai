@@ -43,4 +43,12 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
+    // Uždaryti nuotrauką paspaudus Esc klavišą
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox && lightbox.classList.contains('active')) {
+            lightbox.classList.remove('active');
+        }
+    });
 });
+

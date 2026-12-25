@@ -1,23 +1,36 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nevystantysaugalai.netlify.app/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://nevystantysaugalai.netlify.app/restoranams-ir-renginiams.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nevystantysaugalai.netlify.app/interjero-dizaineriams.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nevystantysaugalai.netlify.app/viesbuciams-ir-sodyboms.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://nevystantysaugalai.netlify.app/musu-istorija.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nevystantysaugalai.netlify.app/verslo-erdviu-apzeldinimas.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>
+
